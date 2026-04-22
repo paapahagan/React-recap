@@ -2,6 +2,8 @@ import { FcMenu } from "react-icons/fc";
 import { GoArrowLeft } from "react-icons/go";
 import { useState } from "react";
 import Task from "./components/Task";
+import User from "./components/User";
+import Condition from "./components/Condition";
 
 function App() {
   const [isSidebarOpen, setIsSidebarOpen] = useState(true);
@@ -10,6 +12,8 @@ function App() {
   const tabs = [
     { id: 1, name: "Overview" },
     { id: 2, name: "Tasks" },
+    { id: 3, name: "User" },
+    { id: 4, name: "Condition" },
   ];
 
   return (
@@ -56,6 +60,8 @@ function App() {
           </div>
 
           {activeTab === "Tasks" && <Task />}
+          {activeTab === "User" && <User />}
+          {activeTab === "Condition" && <Condition />}
         </div>
       </div>
     </div>
